@@ -1,0 +1,8 @@
+{
+  "name": "2Dアクションゲーム仕様書",
+  "description": "横スクロール2Dアクションゲームの仕様書を作成・管理するプロジェクトです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
